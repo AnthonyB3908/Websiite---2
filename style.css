@@ -6,9 +6,9 @@ body {
 
 /* Header */
 .site-header {
-    background-color: midnightblue;
+    background-color: black;
     padding: 10px;
-   color: white;
+    color: darkred;
 }
 
 .site-header h1 {
@@ -22,9 +22,10 @@ body {
 
 /* Sections */
 .section {
-    background-color: white;
+    background-color: darkred;
     padding: 10px;
     margin-bottom: 10px;
+    border-radius: 15px; /* This makes the boxes square rounded */
 }
 
 /* Headings */
